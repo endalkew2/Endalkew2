@@ -1,29 +1,22 @@
-# I'm Endalkew 
+# Endalkew Abere Chekol
+### MSc IT Student | NLP Researcher | Full-Stack Developer
 
-I am an **MSc IT Researcher** and **Software Developer** with a passion for building intelligent systems and scalable web applications. My work sits at the intersection of Natural Language Processing (NLP) and Full-Stack Development.
+I bridge the gap between academic research and scalable software solutions. I hold a B.Sc. in Information Technology with a 3.92 CGPA and am currently focusing on deep learning architectures and high-performance web applications.
 
-### 🔭 Current Focus
-*   **NLP Research:** Specialized in low-resource language processing, specifically the Ge'ez language. 
-*   **Full-Stack Development:** Architecting dynamic web applications using modern JavaScript frameworks (Vue 3, Vite).
+## 🛠 Technical Expertise
+* **Languages & Frameworks:** Python, JavaScript (ES6+), Vue 3, Vite.
+* **Research & AI:** Natural Language Processing (NLP), BiLSTM, GRU, Transformers.
+* **Infrastructure & Security:** Cisco Certified (Cybersecurity, IoT, Linux), Network Configuration.
+* **Core Competencies:** Data Annotation, Statistical Analysis, System Architecture.
 
-### 🛠 Tech Stack
-*   **Languages & Tools:** Python, JavaScript (ES6+), SQL, Git
-*   **Machine Learning/NLP:** PyTorch, Transformers 
-*   **Web Frameworks:** Vue 3, Vite
-*   **Data Science:** Pandas, NumPy, Scikit-learn 
+## 🚀 Featured Projects
+* **Ge'ez NLP Research:** Custom pipeline for low-resource language processing.
+* **School Management System:** Administrative web dashboard built with Vue 3 and Vite, focusing on efficient data entry and visualization.
 
-### 🚀 Featured Projects
+## 🎓 Education & Certifications
+ * **B.Sc. in Information Technology**, Wollo University (3.92 CGPA).
+* **Professional Certifications:** Cisco Cybersecurity, IoT, and Linux Certified.
+ 
+## Let's Contact.
 
-#### 1. School Management System
-*   *Built from scratch using Vue 3 and Vite.*
-*   Features a dynamic dashboard for real-time data visualization and administrative control.
-
-### 📈 GitHub Stats
-![Endalkew's GitHub stats](https://github-readme-stats.vercel.app/api?username=endalkew2&show_icons=true&theme=radical)
-
-### 📬 Let's Connect
-I am currently open to freelance opportunities and research collaborations.
-*   **Email:** endalkewabere2@gmail.com
-  
-
-*“Building solutions, one commit at a time.”*
+## email: endalkewabere2@gmail.com
